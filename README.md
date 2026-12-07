@@ -336,13 +336,9 @@ IGNORA is an **educational prototype**, not a certified product.
 
 ---
 
-## 👥 Team
 
-| Name | Student ID |
-| :--- | :---: |
-| **Pial Ahmed Shosi** | 23201162 |
-| **Sathi Rani Das** | 22101110 |
-| **Tithi Halder** | 23201149 |
+
+
 
 Department of Computer Science and Engineering, **University of Asia Pacific**
 Course: **CSE 316, Microprocessors and Microcontrollers Lab**
